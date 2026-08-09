@@ -15,13 +15,6 @@ Three workflows:
   proportion, what functions are encoded, which genomes can be recovered, and
   where a particular enzyme sits.
 
-It exists because commercial reports answer *"do the reads agree with this
-sequence?"* when the question you actually have is *"is this sequence my
-construct?"*. Those come apart badly on imperfect preps: on the bundled example,
-a delivered 13,373 bp assembly with a mean per-base quality of Q39.5 turns out to
-be a chimera of two molecules, 57 % of it inverted repeat, carrying three copies
-of the ColE1 origin.
-
 **[User manual (PDF)](files/docs/DNAssembler_Manual.pdf)** · also supplied as Word.
 
 ---
