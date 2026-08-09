@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# run output
+results/
+*.bam
+*.bai
+*.paf
+*.log
+
+# large inputs
+*.fastq
+*.fastq.gz
